@@ -18,7 +18,7 @@ handoff to a human representative.
 ### Install
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/codewitharyash/healthcare_chatbot.git
 cd healthcare-collections-bot
 python3 -m venv venv
 source venv/bin/activate
